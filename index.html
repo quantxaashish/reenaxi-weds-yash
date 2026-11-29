@@ -355,7 +355,7 @@ html[lang=hi] #closing .sign{font-family:var(--hid);font-size:clamp(24px,7.4cqw,
 const CONFIG = {
   draft: false,                                   // false once family names are final (hides the badge)
   shareUrl: "",                                  // leave blank: uses the page's own link
-  music: "",                                     // e.g. "music.mp3" once you send the song
+  music: "music.mp3",                                     // e.g. "music.mp3" once you send the song
   bride: { name: "Reenaxi", hi: "रीनाक्षी", hiFull: "सौ. कां. रीनाक्षी" },
   groom: { name: "Yash",    hi: "यश",      hiFull: "चि. यश" },
   monogram: ["R", "Y"],
@@ -676,9 +676,11 @@ const FX=(()=>{
 
 /* ---------------- music: plays CONFIG.music if set ---------------- */
 const Sound=(()=>{ let au=null,on=true;
-  function start(){ if(!CONFIG.music) return; try{ au=new Audio(CONFIG.music); au.loop=true; au.volume=0; const p=au.play(); if(p&&p.catch) p.catch(()=>{});
-      let v=0; const f=setInterval(()=>{ v=Math.min(.85,v+.05); if(au) au.volume=on?v:0; if(v>=.85) clearInterval(f); },120); $('#mute').classList.add('show'); }catch(e){} }
-  function toggle(){ on=!on; if(au){ au.volume=on?.85:0; if(on&&au.paused) au.play().catch(()=>{}); } $('#mute').classList.toggle('off',!on); }
+  if(CONFIG.music){ try{ au=new Audio(); au.src=CONFIG.music; au.loop=true; au.preload='auto'; au.setAttribute('playsinline',''); }catch(e){ au=null; } }
+  function start(){ if(!au) return; try{ au.volume=0; const p=au.play(); if(p&&p.catch) p.catch(()=>{});
+      let v=0; const f=setInterval(()=>{ v=Math.min(.85,v+.05); au.volume=on?v:0; if(v>=.85) clearInterval(f); },120); $('#mute').classList.add('show'); }catch(e){} }
+  function toggle(){ on=!on; if(au){ if(on){ au.volume=.85; au.muted=false; if(au.paused) au.play().catch(()=>{}); } else { au.muted=true; au.volume=0; } } $('#mute').classList.toggle('off',!on); }
+  document.addEventListener('visibilitychange',()=>{ if(!au||!on) return; if(document.hidden) au.pause(); else if(au.currentTime>0) au.play().catch(()=>{}); });
   return {start,toggle};
 })();
 
