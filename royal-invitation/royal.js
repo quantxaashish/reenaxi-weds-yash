@@ -35,9 +35,9 @@ function gateHasOpened() {
   }
 }
 
-function openGate(withMusic) {
+function openGate() {
   if (gate.classList.contains("opening")) return;
-  if (withMusic) playScore();
+  playScore();
   try {
     sessionStorage.setItem(gateKey, "yes");
   } catch {
@@ -54,13 +54,23 @@ function openGate(withMusic) {
 
 const supportsDialogs = typeof gate.showModal === "function";
 if (supportsDialogs && !location.hash && !gateHasOpened()) {
-  gate.querySelector(".enter").addEventListener("click", () => openGate(true));
-  gate.querySelector(".quiet").addEventListener("click", () => openGate(false));
+  const openingCard = gate.querySelector(".gate-card");
+  openingCard.addEventListener("click", openGate);
+  openingCard.addEventListener("keydown", (event) => {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      openGate();
+    }
+  });
   gate.addEventListener("cancel", (event) => {
     event.preventDefault();
-    openGate(false);
+    openGate();
   });
   gate.showModal();
+} else {
+  document.addEventListener("click", (event) => {
+    if (!event.target.closest(".music-control")) playScore();
+  }, { once: true });
 }
 
 const chapters = Array.from(document.querySelectorAll(".chapter"));
