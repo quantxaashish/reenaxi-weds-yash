@@ -133,7 +133,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid #bc8b50; outline-offs
   position: relative; border: 1px solid var(--section-line); padding: 8px;
   box-shadow: 0 24px 55px #200d1433; width: min(100%, 490px); margin-inline: auto;
 }
-.ceremony-art img { background: var(--section-bg); height: auto; }
+.ceremony-art img { background: var(--section-bg); height: auto; aspect-ratio: 1; object-fit: cover; object-position: 50% 100%; }
 .ceremony-copy { max-width: 530px; }
 .ceremony h2 { font-size: clamp(4rem, 9.15vw, 9.25rem); margin: .65rem 0 .4rem; }
 .ceremony .eyebrow { color: var(--section-accent); }
