@@ -100,7 +100,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid #bc8b50; outline-offs
 .couple { background: #f6ead8; padding-block: clamp(4rem, 8vw, 8rem); }
 .couple-layout { display: grid; grid-template-columns: .95fr 1.05fr; gap: clamp(1.75rem, 6vw, 6rem); align-items: center; }
 .couple-portrait { position: relative; padding: 8px; border: 1px solid #ac8151; background: #e8ceb0; }
-.couple-portrait img { aspect-ratio: 4 / 4.55; object-fit: cover; object-position: 58% 46%; }
+.couple-portrait img { aspect-ratio: 4 / 4.55; object-fit: cover; object-position: 50% 100%; }
 .couple-portrait figcaption {
   position: absolute; left: 50%; bottom: 15px; transform: translateX(-50%); white-space: nowrap;
   padding: .3rem 1rem; background: var(--deep); color: #f2d7a6; border: 1px solid #c79a61;
@@ -169,11 +169,9 @@ a:focus-visible, button:focus-visible { outline: 3px solid #bc8b50; outline-offs
 .photo { position: relative; display: block; overflow: hidden; background: #ac8b79; border: 1px solid #bca181; }
 .photo img { aspect-ratio: 4 / 3; object-fit: cover; transition: transform .35s; }
 .photo:hover img { transform: scale(1.035); }
-.photo:nth-child(2) img { object-position: 55% 30%; }
-.photo:nth-child(3) img { object-position: 50% 60%; }
-.photo:nth-child(4) img { object-position: 50% 38%; }
-.photo:nth-child(5) img { object-position: 50% 25%; }
-.photo:nth-child(n+6) img { object-position: 50% 29%; }
+.photo-portrait img { object-position: 50% 100%; }
+.photo-detail img { object-position: 50% 50%; }
+.photo-windows img { object-position: 50% 75%; }
 
 .venue { background: #ead4b6; padding-block: clamp(4rem, 8vw, 7.4rem); }
 .venue-layout { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(2rem, 7vw, 6rem); align-items: center; }
@@ -356,7 +354,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid #bc8b50; outline-offs
   .event-date { margin-top: 1.15rem; }
   .ceremony .chapter-link { margin-top: .6rem; }
   .gallery-head { margin-bottom: 1rem; gap: .55rem; }
-  .contact-sheet { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .contact-sheet { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .photo img { aspect-ratio: 1 / 1; }
   .venue-art { min-height: 240px; }
   .city-mark { width: min(100%, 184px); min-height: 157px; }
