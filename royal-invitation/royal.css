@@ -84,6 +84,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid #bc8b50; outline-offs
 }
 .cover .eyebrow { color: #f1d39c; margin-top: .65rem; }
 .cover h1 { font-size: clamp(5rem, 9.6vw, 10.5rem); line-height: .72; letter-spacing: -.072em; margin: 1.2rem 0 1.4rem; }
+.cover h1:focus { outline: none; }
 .cover h1 span { display: block; }
 .cover h1 span + span { margin-top: .2em; }
 .cover h1 i { color: var(--gold); font-size: .65em; font-weight: 500; }
