@@ -4,10 +4,12 @@ PRODID:-//Reenaxi and Yash//Royal Invitation//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:reenaxi-yash-haldi-2026
-DTSTAMP:20261108T070300Z
+DTSTAMP:20261129T120000Z
+SEQUENCE:1
 DTSTART:20261203T053000Z
 SUMMARY:Reenaxi and Yash · Haldi
-LOCATION:17 E Samudayak Bhawan\, Chopasni Housing Board\, Jodhpur
+LOCATION:Oswal Community Hall\, Near Telegraph Office\, Sardarpura\,
+ Jodhpur
 END:VEVENT
 BEGIN:VEVENT
 UID:reenaxi-yash-sangeet-2026

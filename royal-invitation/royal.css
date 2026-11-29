@@ -147,6 +147,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid #bc8b50; outline-offs
 .event-date time + time { font-size: 1.12rem; font-weight: 600; color: var(--section-ink); margin-top: .16rem; }
 .event-description { max-width: 34ch; margin-top: 1.15rem; }
 .ceremony .chapter-link { margin-top: 1.1rem; color: var(--section-accent); }
+.ceremony address { font-style: normal; font-size: .9rem; margin-top: .3rem; }
 .dress { margin-top: 1rem; }
 .dress .eyebrow { font-size: .63rem; }
 .dress strong { font-weight: 600; }
@@ -199,6 +200,9 @@ a:focus-visible, button:focus-visible { outline: 3px solid #bc8b50; outline-offs
 .venue-actions .gold { background: var(--wine); color: #fff0d9; border-color: var(--wine); }
 .venue-actions .gold:hover { background: #6c3340; border-color: #6c3340; }
 .venue-actions .chapter-link { color: #69422b; }
+.haldi-venue { border-top: 1px solid var(--line); margin-top: 1.6rem; padding-top: 1.25rem; scroll-margin-top: calc(var(--mast) + 16px); }
+.haldi-venue h3 { font-size: 2.2rem; line-height: 1.05; }
+.haldi-venue address { margin-top: .6rem; font-weight: 400; }
 .farewell {
   padding: clamp(3.6rem, 8vw, 8rem) 22px max(110px, 9vw); display: grid; place-items: center;
   text-align: center; background: #f8ebd8 url("assets/paper-lattice.svg") repeat;
