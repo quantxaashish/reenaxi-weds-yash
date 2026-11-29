@@ -162,6 +162,10 @@ a:focus-visible, button:focus-visible { outline: 3px solid #bc8b50; outline-offs
 .gallery-head h2 { margin-top: .65rem; font-size: clamp(3rem, 6.1vw, 6.25rem); }
 .gallery-head > p { color: #6d5043; }
 .contact-sheet { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(6px, 1vw, 13px); }
+.couple-film { max-width: 840px; margin: 0 auto 1.5rem; padding: 7px; border: 1px solid #bca181; background: #f4e7d5; }
+.couple-film video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: var(--deep); }
+.couple-film figcaption { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .25rem 1rem; padding: .5rem .3rem .1rem; color: #674d43; font-size: .85rem; }
+.couple-film figcaption span { font-size: .75rem; }
 .photo { position: relative; display: block; overflow: hidden; background: #ac8b79; border: 1px solid #bca181; }
 .photo img { aspect-ratio: 4 / 3; object-fit: cover; transition: transform .35s; }
 .photo:hover img { transform: scale(1.035); }

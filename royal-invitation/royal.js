@@ -139,7 +139,7 @@ if (supportsDialogs) {
   chapterMenu.querySelector(".close-menu").addEventListener("click", () => chapterMenu.close());
   chapterLinks.forEach((link) => link.addEventListener("click", () => chapterMenu.close()));
   swipe(document.querySelector("main"), (direction) => goToChapter(currentChapter + direction),
-    (event, point) => !event.target.closest("a, button") && point.clientX > 26 && point.clientX < window.innerWidth - 26);
+    (event, point) => !event.target.closest("a, button, video") && point.clientX > 26 && point.clientX < window.innerWidth - 26);
 }
 
 if ("IntersectionObserver" in window && !motionPreference.matches) {
