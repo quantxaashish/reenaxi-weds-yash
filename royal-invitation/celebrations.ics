@@ -3,6 +3,13 @@ VERSION:2.0
 PRODID:-//Reenaxi and Yash//Royal Invitation//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
+UID:reenaxi-yash-ganesh-pujan-2026
+DTSTAMP:20261129T180119Z
+DTSTART:20261202T053000Z
+SUMMARY:Reenaxi and Yash · Ganesh Pujan
+LOCATION:Our residence\, 154\, 17 E\, Chopasni Housing Board\, Jodhpur
+END:VEVENT
+BEGIN:VEVENT
 UID:reenaxi-yash-haldi-2026
 DTSTAMP:20261129T120000Z
 SEQUENCE:1

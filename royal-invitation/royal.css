@@ -153,6 +153,14 @@ a:focus-visible, button:focus-visible { outline: 3px solid #bc8b50; outline-offs
 .dress strong { font-weight: 600; }
 .palette { display: flex; gap: .4rem; margin-top: .35rem; }
 .palette span { width: 22px; height: 22px; border: 1px solid #6c502b72; border-radius: 50%; background: var(--swatch); }
+.pujan { --section-bg: #fff3df; --section-ink: #42291d; --section-accent: #99532a; --section-line: #ad7d447c; background-image: radial-gradient(ellipse at 18% 20%, #f3dcac, transparent 72%); }
+.pujan-art { aspect-ratio: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2rem; padding: clamp(24px, 4vw, 48px); background: #fff8ec; }
+.pujan-art img { width: 100%; max-width: 380px; height: auto; aspect-ratio: auto; background: transparent; }
+.pujan-art .ornament { color: var(--section-accent); }
+.pujan-mantra, .pujan-hindi { font-family: "Nirmala UI", "Kohinoor Devanagari", system-ui, sans-serif; color: var(--section-accent); }
+.pujan-mantra { font-size: clamp(1.2rem, 2.5vw, 1.7rem); }
+.pujan-hindi { font-size: 1.6rem; margin-top: 1rem; }
+.pujan h2 { font-size: clamp(3.6rem, 7.3vw, 7rem); }
 .haldi { --section-bg: #faeccc; --section-ink: #42291d; --section-accent: #8a4a23; --section-line: #ad7d447c; background-image: radial-gradient(ellipse at 18% 20%, #f4d995, transparent 72%); }
 .sangeet { --section-bg: #202238; --section-ink: #fff1e1; --section-accent: #efc687; --section-line: #d2a56e75; background-image: radial-gradient(ellipse at 80% 22%, #46405e, transparent 72%); }
 .sangeet .ceremony-art { grid-column: 2; grid-row: 1; }
