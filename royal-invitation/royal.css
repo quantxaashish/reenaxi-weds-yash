@@ -379,6 +379,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid #bc8b50; outline-offs
   .photo img { aspect-ratio: 1 / 1; }
   .venue-art { min-height: 240px; }
   .city-mark { width: min(100%, 184px); min-height: 157px; }
+  .design-credit { position: static; justify-self: end; max-width: 100%; margin-top: 1.5rem; font-size: .78rem; }
   .chapter-dock { left: 50%; right: auto; transform: translateX(-50%); }
   .lightbox { padding-inline: 6px; }
   .lightbox img { max-width: calc(100vw - 38px); }
