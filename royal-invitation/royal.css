@@ -227,21 +227,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid #bc8b50; outline-offs
 .farewell .chapter-link { margin-top: .7rem; color: var(--bronze); }
 
 
-.brother-note {
-  width: min(100%, 690px); margin-top: clamp(2rem, 5vw, 3.5rem);
-  padding: clamp(26px, 5vw, 48px) clamp(22px, 5vw, 48px);
-  background: #fff7e9; border: 1px solid #d0ae84; color: #674d43; text-align: left;
-}
-.sibling-photo {
-  width: min(100%, 320px); height: auto; margin: 0 auto 1.65rem;
-  border: 5px solid #fffcf5; outline: 1px solid #d0ae84; box-shadow: 0 8px 24px #42291d18;
-}
-.brother-note h3 { font-size: clamp(2.2rem, 5vw, 3rem); line-height: 1.15; text-align: center; color: var(--ink); margin-bottom: 1.35rem; }
-.brother-note p { font-size: 1rem; line-height: 1.8; }
-.brother-note p + p { margin-top: 1rem; }
-.brother-note .brother-note-closing { margin-top: 1.6rem; color: var(--bronze); }
-.brother-note .brother-signature { font: italic 500 1.8rem/1.4 var(--serif); color: var(--ink); margin-top: .65rem; }
-.design-credit { max-width: 36ch; margin-top: 1.6rem; font-size: .78rem; line-height: 1.7; color: #795e4e; }
+.design-credit { position: absolute; right: 22px; bottom: 78px; max-width: calc(100% - 44px); text-align: right; font-size: .72rem; line-height: 1.6; color: #795e4e; }
 
 .chapter-dock {
   position: fixed; z-index: 4; bottom: max(13px, env(safe-area-inset-bottom, 0px)); right: 18px;
