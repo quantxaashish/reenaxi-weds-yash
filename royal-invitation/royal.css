@@ -157,7 +157,8 @@ a:focus-visible, button:focus-visible { outline: 3px solid #bc8b50; outline-offs
 .pujan-art { aspect-ratio: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2rem; padding: clamp(24px, 4vw, 48px); background: #fff8ec; }
 .pujan-art img { width: 100%; max-width: 380px; height: auto; aspect-ratio: auto; background: transparent; }
 .pujan-art .ornament { color: var(--section-accent); }
-.pujan-mantra, .pujan-hindi { font-family: "Nirmala UI", "Kohinoor Devanagari", system-ui, sans-serif; color: var(--section-accent); }
+.devanagari, .pujan-mantra, .pujan-hindi { font-family: "Nirmala UI", "Kohinoor Devanagari", system-ui, sans-serif; }
+.pujan-mantra, .pujan-hindi { color: var(--section-accent); }
 .pujan-mantra { font-size: clamp(1.2rem, 2.5vw, 1.7rem); }
 .pujan-hindi { font-size: 1.6rem; margin-top: 1rem; }
 .pujan h2 { font-size: clamp(3.6rem, 7.3vw, 7rem); }
@@ -222,6 +223,8 @@ a:focus-visible, button:focus-visible { outline: 3px solid #bc8b50; outline-offs
 .farewell .ornament { color: var(--bronze); margin-bottom: 1rem; }
 .farewell h2 { font-size: clamp(3.25rem, 7vw, 6.3rem); margin: .75rem 0 1rem; }
 .farewell h2 + p { max-width: 32ch; margin-inline: auto; color: #674d43; }
+.farewell h2.devanagari { line-height: 1.5; letter-spacing: 0; }
+.farewell h2 + p.devanagari { font-size: clamp(1.05rem, 1.65vw, 1.2rem); line-height: 1.9; letter-spacing: 0; }
 .signature { margin-top: 1.25rem; font: italic 500 1.55rem/1.2 var(--serif); color: var(--bronze); }
 .signature span { font-size: clamp(2.3rem, 4.8vw, 3.65rem); color: var(--ink); }
 .farewell .chapter-link { margin-top: .7rem; color: var(--bronze); }
